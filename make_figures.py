@@ -36,7 +36,7 @@ for j,(m,label) in enumerate(MODELS):
         ax.set_ylim(-8,112); ax.set_xticks(xs); ax.set_xticklabels(QS,rotation=45,fontsize=7.5)
         ax.grid(axis="y",lw=0.3,color="#CCCCCC")
         if i==0: ax.set_title(label,fontsize=9)
-        if j==0: ax.set_ylabel(f"{'Belebele' if b=='Belebele' else 'Global-MMLU-Lite'}\nknowledge lost (%)",fontsize=8.5)
+        if j==0: ax.set_ylabel(f"{'Belebele' if b=='Belebele' else 'Global-MMLU-Lite'}\nabove-chance accuracy lost (%)",fontsize=8.5)
 h,l=axes[0,0].get_legend_handles_labels()
 fig.legend(h,l,loc="lower center",ncol=4,frameon=False,fontsize=8,bbox_to_anchor=(0.5,-0.03))
 fig.tight_layout(rect=(0,0.06,1,1)); fig.savefig("fig2_loss_curves.png",bbox_inches="tight"); plt.close()
@@ -51,7 +51,7 @@ labels=[f"{q.replace('_K_M','_K_M')} {('BLB' if b=='Belebele' else 'GMM')} {shor
 y=np.arange(len(d))[::-1]
 fig,axes=plt.subplots(1,2,figsize=(6.6,6.4),sharey=True)
 for ax,(c,lo,hi,p,title) in zip(axes,[("excess_raw","raw_lo","raw_hi","p_raw_holm","(a) Raw excess drop (accuracy points)"),
-                                      ("excess_norm","norm_lo","norm_hi","p_norm_holm","(b) Chance-normalized excess (% of knowledge)")]):
+                                      ("excess_norm","norm_lo","norm_hi","p_norm_holm","(b) Chance-normalized excess (% of above-chance accuracy)")]):
     sig=d[p].values<0.05
     ax.hlines(y,d[lo],d[hi],color="black",lw=0.8)
     ax.scatter(d[c][~sig],y[~sig],marker="o",s=14,facecolor="white",edgecolor="black",zorder=3,label="n.s. (Holm)")

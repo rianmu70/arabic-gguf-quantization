@@ -1,6 +1,6 @@
 # Does Quantization Hurt Arabic More?
 
-Code and data for the paper *"Does Quantization Hurt Arabic More? A Chance-Normalized, Paired Evaluation of GGUF-Quantized Small Language Models"* (R. A. Mubarak, submitted to JJCIT).
+Code and data for the paper *"Does Quantization Hurt Arabic More? A Chance-Normalized, Paired Evaluation of GGUF-Quantized Small Language Models"* (R. A. Mubarak).
 
 ## Files
 
