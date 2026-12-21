@@ -13,6 +13,7 @@ Code and data for the paper *"Does Quantization Hurt Arabic More? A Chance-Norma
 | `run2_samples.csv` | Item-level correctness for every configuration (used for the paired bootstrap) |
 | `run2_fertility.csv` | Tokenizer fertility (tokens per word) |
 | `run2_analysis_rq1.csv`, `run2_analysis_rq2.csv` | Full statistical results (raw and chance-normalized, 95% CI, Holm-adjusted p-values) |
+| `robustness_analysis.py` | Robustness checks: relative accuracy drop, passage-level bootstrap for Belebele, 100,000 resamples (`python robustness_analysis.py run2_samples.csv`) |
 
 ## Setup
 
